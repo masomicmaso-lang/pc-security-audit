@@ -4,7 +4,7 @@
 
 ## Схема работы
 
-![Схема работы](images/scheme.png)
+![Схема работы](images/images/scheme.png)
 
 Прога идет по шагам и в конце сохраняет результат в обычный текстовый файл `security_report.txt`. При желании можно закинуть скрипт в планировщик задач, чтобы он сам запускался по расписанию.
 
@@ -19,7 +19,7 @@
 
 1. Скачиваем репозиторий:
 ```bash
-git clone https://github.com
+git clone https://github.com/masomicmaso-lang/pc-security-audit.git
 cd pc-security-audit
 ```
 
@@ -32,4 +32,4 @@ python audit.py
 
 Запускал у себя на винде через PyCharm. После прогона рядом со скриптом появляется файл `security_report.txt` с логом проверки.
 
-![Скрин запуска](images/screenshot_run.png)
+![Скрин запуска](images/images/screenshot_run.png)
